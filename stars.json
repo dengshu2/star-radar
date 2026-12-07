@@ -1,1602 +1,2031 @@
 {
   "user": "dengshu2",
-  "generated_at": "2026-11-30T04:05:56+00:00",
-  "window_start": "2026-11-23T04:05:56+00:00",
-  "window_end": "2026-11-30T04:05:56+00:00",
+  "generated_at": "2026-12-07T04:09:09+00:00",
+  "window_start": "2026-11-30T04:09:09+00:00",
+  "window_end": "2026-12-07T04:09:09+00:00",
   "window_days": 7,
   "following_count": 18,
-  "repo_count": 69,
+  "repo_count": 92,
   "errors": [],
   "repos": [
     {
-      "full_name": "christopherowen/spark-ds41f",
-      "html_url": "https://github.com/christopherowen/spark-ds41f",
-      "description": "Reproducible Docker/vLLM deployment, tuning, and benchmarks for DeepSeek V4.1 Flash on a switchless three-node or four-node DGX Spark fabric.",
+      "full_name": "baidu/Unlimited-SVG",
+      "html_url": "https://github.com/baidu/Unlimited-SVG",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
       "language": "Python",
-      "topics": [
-        "deepseek",
-        "dgx-spark",
-        "distributed-inference",
-        "docker",
-        "roce",
-        "vllm"
+      "topics": [],
+      "stargazers_count": 3485,
+      "forks_count": 263,
+      "created_at": "2026-11-25T03:33:15Z",
+      "pushed_at": "2026-12-01T10:10:38Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "ouyangzhiping",
+        "mrexodia",
+        "yihong0618"
       ],
-      "stargazers_count": 298,
-      "forks_count": 83,
-      "created_at": "2026-09-20T08:58:33Z",
-      "pushed_at": "2026-11-30T02:43:32Z",
+      "first_starred_at": "2026-12-01T17:39:19Z",
+      "network_star_count": 3
+    },
+    {
+      "full_name": "wrong-nebula/forma",
+      "html_url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
+        "mcp",
+        "rust",
+        "step"
+      ],
+      "stargazers_count": 11480,
+      "forks_count": 935,
+      "created_at": "2026-12-02T18:09:07Z",
+      "pushed_at": "2026-12-06T19:17:18Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "ouyangzhiping",
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-25T14:16:17Z",
+      "first_starred_at": "2026-12-02T23:41:28Z",
       "network_star_count": 2
     },
     {
-      "full_name": "LadybirdBrowser/ladybird",
-      "html_url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "topics": [
-        "browser",
-        "browser-engine"
-      ],
-      "stargazers_count": 69962,
-      "forks_count": 3357,
-      "created_at": "2024-05-30T09:18:10Z",
-      "pushed_at": "2026-11-30T03:32:24Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mitsuhiko"
-      ],
-      "first_starred_at": "2026-11-23T22:32:05Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "HKUDS/nanobot",
-      "html_url": "https://github.com/HKUDS/nanobot",
-      "description": "Your lightweight open-source personal agent.",
+      "full_name": "jasontitus/dsv41-loop-eval",
+      "html_url": "https://github.com/jasontitus/dsv41-loop-eval",
+      "description": "DeepSeek-V4.1 Looped Reasoning (R5-A) 1-command eval kit for M3 Ultra & DGX Sparks",
       "language": "Python",
-      "topics": [
-        "agent-framework",
-        "ai-agent",
-        "ai-agents",
-        "chatbot",
-        "chatops",
-        "discord-bot",
-        "llm-agents",
-        "llms",
-        "local-llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "openai-compatible",
-        "openclaw",
-        "personal-ai-assistant",
-        "python",
-        "self-hosted",
-        "telegram-bot-ai-assistant",
-        "webui",
-        "workflow-automation"
-      ],
-      "stargazers_count": 50447,
-      "forks_count": 8782,
-      "created_at": "2026-02-01T07:16:15Z",
-      "pushed_at": "2026-11-30T02:46:08Z",
+      "topics": [],
+      "stargazers_count": 179,
+      "forks_count": 18,
+      "created_at": "2026-12-01T12:16:27Z",
+      "pushed_at": "2026-12-07T00:13:57Z",
       "archived": false,
       "fork": false,
       "starred_by": [
-        "ouyangzhiping"
+        "ouyangzhiping",
+        "mrexodia"
       ],
-      "first_starred_at": "2026-11-24T03:59:49Z",
-      "network_star_count": 1
+      "first_starred_at": "2026-12-02T03:19:29Z",
+      "network_star_count": 2
     },
     {
-      "full_name": "solidjs/solid",
-      "html_url": "https://github.com/solidjs/solid",
-      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "full_name": "jasontitus/mlx-stq-trainer",
+      "html_url": "https://github.com/jasontitus/mlx-stq-trainer",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 29,
+      "forks_count": 7,
+      "created_at": "2026-11-04T23:49:08Z",
+      "pushed_at": "2026-12-07T00:46:49Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "ouyangzhiping",
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T03:19:31Z",
+      "network_star_count": 2
+    },
+    {
+      "full_name": "stablyai/orca",
+      "html_url": "https://github.com/stablyai/orca",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
       "topics": [
-        "declarative",
-        "fine-grained",
-        "javascript",
-        "jsx",
-        "performance",
-        "proxies",
-        "reactive",
-        "solid"
-      ],
-      "stargazers_count": 37026,
-      "forks_count": 1223,
-      "created_at": "2018-04-24T16:36:27Z",
-      "pushed_at": "2026-11-28T10:51:38Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-26T09:29:49Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "jdx/mise",
-      "html_url": "https://github.com/jdx/mise",
-      "description": "dev tools, env vars, task runner",
-      "language": "Rust",
-      "topics": [],
-      "stargazers_count": 36638,
-      "forks_count": 1557,
-      "created_at": "2023-01-09T14:44:21Z",
-      "pushed_at": "2026-11-30T03:25:13Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-25T05:09:27Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "lexmount/moli",
-      "html_url": "https://github.com/lexmount/moli",
-      "description": "Best headless browser for AI agents. Lite, Fast, High-Compatibility. Built in Rust",
-      "language": "Rust",
-      "topics": [
+        "agent-ide",
         "ai-agents",
-        "ai-tools",
-        "browser",
-        "browser-automation",
-        "cloud-browser",
-        "headless",
-        "headless-browser",
-        "kitesurf",
-        "playwright",
-        "puppeteer",
-        "rust",
-        "servo",
-        "web-crawler",
-        "web-crawling",
-        "web-scraper",
-        "web-scraping"
-      ],
-      "stargazers_count": 24661,
-      "forks_count": 715,
-      "created_at": "2026-08-10T13:20:30Z",
-      "pushed_at": "2026-11-29T22:45:26Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-25T14:52:31Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "ace-step/ACE-Step-1.5",
-      "html_url": "https://github.com/ace-step/ACE-Step-1.5",
-      "description": "The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.",
-      "language": "Python",
-      "topics": [
-        "text2music"
-      ],
-      "stargazers_count": 15316,
-      "forks_count": 2044,
-      "created_at": "2025-09-04T02:00:07Z",
-      "pushed_at": "2026-11-08T16:58:40Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T14:38:23Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "omnigent-ai/omnigent",
-      "html_url": "https://github.com/omnigent-ai/omnigent",
-      "description": "Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.",
-      "language": "Python",
-      "topics": [
-        "agent-framework",
-        "agent-governance",
-        "agent-orchestration",
-        "agents",
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "claude-code",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "llm",
-        "ml",
-        "multi-agent",
-        "python",
-        "sandbox"
-      ],
-      "stargazers_count": 11604,
-      "forks_count": 1957,
-      "created_at": "2026-06-11T12:18:13Z",
-      "pushed_at": "2026-11-30T03:56:46Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-24T04:00:55Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "aden-hive/hive",
-      "html_url": "https://github.com/aden-hive/hive",
-      "description": "Multi-Agent Harness for Production AI",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "agent-framework",
-        "agent-skills",
-        "anthropic",
         "automation",
-        "autonomous-agents",
-        "claude",
-        "harness",
-        "harness-engineering",
-        "human-in-the-loop",
-        "openai",
-        "python",
-        "self-hosted",
-        "self-improving"
-      ],
-      "stargazers_count": 11194,
-      "forks_count": 5629,
-      "created_at": "2026-01-12T00:04:22Z",
-      "pushed_at": "2026-11-29T22:54:31Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-24T04:01:53Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "xcl-dev/xcl",
-      "html_url": "https://github.com/xcl-dev/xcl",
-      "description": "Xbox Series compatibility layer for Windows - runs console game code natively, reimplements the console system libraries and recompiles RDNA2 shaders to DXIL",
-      "language": "Rust",
-      "topics": [
-        "d3d12",
-        "gdk",
-        "rdna2",
-        "xbox"
-      ],
-      "stargazers_count": 8882,
-      "forks_count": 1247,
-      "created_at": "2026-11-20T20:03:21Z",
-      "pushed_at": "2026-11-30T04:05:34Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-24T01:14:59Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "anomalyco/rune",
-      "html_url": "https://github.com/anomalyco/rune",
-      "description": "Rune: Native UI framework",
-      "language": "Rust",
-      "topics": [],
-      "stargazers_count": 8843,
-      "forks_count": 398,
-      "created_at": "2026-10-22T05:51:40Z",
-      "pushed_at": "2026-11-30T04:05:56Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-28T06:18:35Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "rlaope/oh-my-hermes",
-      "html_url": "https://github.com/rlaope/oh-my-hermes",
-      "description": "⚚ The ultrawork agent with AI coworkers wired into you",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "ai-agent",
-        "ai-tools",
+        "bot",
         "claude-code",
         "codex",
+        "ghostty",
+        "grok-bot",
         "hermes-agent",
-        "hermes-skill",
-        "skills"
+        "mobile-app",
+        "muse",
+        "openclaw",
+        "opencode",
+        "orchestration",
+        "pi",
+        "runtime",
+        "swarm",
+        "terminal",
+        "worktrees",
+        "yc-backed"
       ],
-      "stargazers_count": 6213,
-      "forks_count": 506,
-      "created_at": "2026-06-03T13:00:34Z",
-      "pushed_at": "2026-11-30T03:58:35Z",
+      "stargazers_count": 160891,
+      "forks_count": 10362,
+      "created_at": "2026-03-17T03:28:57Z",
+      "pushed_at": "2026-12-07T04:08:46Z",
       "archived": false,
       "fork": false,
       "starred_by": [
-        "mrexodia"
+        "tw93"
       ],
-      "first_starred_at": "2026-11-26T22:45:52Z",
+      "first_starred_at": "2026-12-01T04:27:48Z",
       "network_star_count": 1
     },
     {
-      "full_name": "HeartMuLa/heartlib",
-      "html_url": "https://github.com/HeartMuLa/heartlib",
-      "description": "HeartMuLa Official Repo: The Most Powerful Open-Source Music Generation Model of 2026",
-      "language": "Python",
+      "full_name": "mlabonne/llm-course",
+      "html_url": "https://github.com/mlabonne/llm-course",
+      "description": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
+      "language": "",
       "topics": [
-        "ai-music",
-        "audio-codec",
-        "cover-song",
-        "music-ai",
-        "music-generation",
-        "music-remix",
-        "pytorch",
-        "text-to-music"
-      ],
-      "stargazers_count": 3829,
-      "forks_count": 481,
-      "created_at": "2026-01-15T07:53:15Z",
-      "pushed_at": "2026-11-19T05:51:23Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T14:42:39Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "alesha-pro/llm.asm",
-      "html_url": "https://github.com/alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "language": "Python",
-      "topics": [
-        "assembly",
-        "avx2",
-        "bare-metal",
+        "course",
+        "large-language-models",
         "llm",
         "machine-learning",
-        "nasm",
-        "osdev",
-        "qwen",
-        "transformer",
-        "x86-64"
+        "roadmap"
       ],
-      "stargazers_count": 3788,
-      "forks_count": 588,
-      "created_at": "2026-11-25T07:28:51Z",
-      "pushed_at": "2026-11-29T19:35:30Z",
+      "stargazers_count": 85573,
+      "forks_count": 9960,
+      "created_at": "2023-06-17T22:16:25Z",
+      "pushed_at": "2026-02-05T13:09:26Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-27T01:23:03Z",
+      "first_starred_at": "2026-12-04T01:04:56Z",
       "network_star_count": 1
     },
     {
-      "full_name": "longbridge/nsh",
-      "html_url": "https://github.com/longbridge/nsh",
-      "description": "Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.",
-      "language": "Rust",
-      "topics": [
-        "cross-platform",
-        "gui",
-        "native",
-        "nsh"
-      ],
-      "stargazers_count": 3675,
-      "forks_count": 273,
-      "created_at": "2026-10-14T14:59:36Z",
-      "pushed_at": "2026-11-30T04:00:38Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-26T09:28:37Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "sybil-solutions/inference-optimisation-skill",
-      "html_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
+      "full_name": "hindsightai/hindsight",
+      "html_url": "https://github.com/hindsightai/hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "topics": [
-        "agent-skill",
-        "benchmarking",
-        "claude-code",
-        "inference",
-        "llm",
-        "speculative-decoding"
-      ],
-      "stargazers_count": 2978,
-      "forks_count": 274,
-      "created_at": "2026-11-16T18:40:04Z",
-      "pushed_at": "2026-11-28T14:44:33Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T14:07:45Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "ashhart/TensorFold",
-      "html_url": "https://github.com/ashhart/TensorFold",
-      "description": "LLM Inference Engine for Metal, CUDA and Vulkan.",
-      "language": "Zig",
-      "topics": [
-        "ai",
-        "ai-tools",
-        "llm",
-        "llm-inference",
-        "llm-tools"
-      ],
-      "stargazers_count": 2542,
-      "forks_count": 566,
-      "created_at": "2026-06-19T20:27:39Z",
-      "pushed_at": "2026-11-30T03:33:29Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T13:26:48Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "anomalyco/opencode-rune",
-      "html_url": "https://github.com/anomalyco/opencode-rune",
-      "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
-      "language": "Rust",
-      "topics": [],
-      "stargazers_count": 1594,
-      "forks_count": 72,
-      "created_at": "2026-11-04T17:45:01Z",
-      "pushed_at": "2026-11-30T03:57:01Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-28T06:14:23Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "deterministic-machines/deslop-please",
-      "html_url": "https://github.com/deterministic-machines/deslop-please",
-      "description": "Bring (back) sanity to your code",
-      "language": "Rust",
-      "topics": [],
-      "stargazers_count": 1527,
-      "forks_count": 91,
-      "created_at": "2026-11-22T05:36:03Z",
-      "pushed_at": "2026-11-28T23:32:58Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-23T23:53:22Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "ix-infrastructure/Ix",
-      "html_url": "https://github.com/ix-infrastructure/Ix",
-      "description": "Understand any codebase instantly. System intelligence for codebases, built for humans and AI.",
-      "language": "TypeScript",
-      "topics": [
-        "ai",
+        "agentic-ai",
+        "agents",
         "ai-memory",
-        "claude-code",
-        "cli",
-        "code-analysis",
-        "code-mapping",
-        "code-memory",
-        "codebase-understanding",
-        "codex",
-        "developer-tools",
-        "llm",
-        "openclaw",
-        "persistent-memory",
-        "program-analysis",
-        "software-architecture",
-        "system-intelligence",
-        "system-mapping"
+        "memory"
       ],
-      "stargazers_count": 1333,
-      "forks_count": 112,
-      "created_at": "2026-03-03T04:48:38Z",
-      "pushed_at": "2026-11-30T02:26:29Z",
+      "stargazers_count": 65270,
+      "forks_count": 7479,
+      "created_at": "2025-10-30T11:49:48Z",
+      "pushed_at": "2026-12-06T15:32:23Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-28T10:27:22Z",
+      "first_starred_at": "2026-12-03T21:39:39Z",
       "network_star_count": 1
     },
     {
-      "full_name": "Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
-      "html_url": "https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
-      "description": "Imagination Studio by keys+Wasserman powered by TensorFold: an AI film studio for Mac and NVIDIA DGX Spark. Plan a film like a crew (Slate workflow by Sam Wasserman), render Qwen-Image-2.1 / FLUX3-K pictures and MiniMax H3 / FastH3 video with sound on TensorFold.",
-      "language": "Python",
-      "topics": [
-        "ai-filmmaking",
-        "apple-silicon",
-        "dgx-spark",
-        "fasth3",
-        "lora",
-        "minimax-h3",
-        "mlx",
-        "qwen-image",
-        "slate",
-        "tensorfold",
-        "text-to-video"
-      ],
-      "stargazers_count": 1294,
-      "forks_count": 241,
-      "created_at": "2026-10-04T17:40:44Z",
-      "pushed_at": "2026-11-18T00:11:46Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T03:25:49Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "sous-labs/songe",
-      "html_url": "https://github.com/sous-labs/songe",
-      "description": "A training engine for your local model, using your idle compute",
-      "language": "Python",
-      "topics": [
-        "coding-agents",
-        "distillation",
-        "fine-tuning",
-        "llm",
-        "local-llm",
-        "lora",
-        "mlx"
-      ],
-      "stargazers_count": 1121,
-      "forks_count": 93,
-      "created_at": "2026-11-20T11:01:20Z",
-      "pushed_at": "2026-11-30T04:01:48Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-25T11:21:57Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "Dittobyte/Recompia",
-      "html_url": "https://github.com/Dittobyte/Recompia",
-      "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
-      "language": "C++",
-      "topics": [
-        "linux",
-        "macos",
-        "native",
-        "recomp",
-        "recompia",
-        "recompilation",
-        "static-recompilation",
-        "windows"
-      ],
-      "stargazers_count": 1101,
-      "forks_count": 60,
-      "created_at": "2026-11-02T21:44:06Z",
-      "pushed_at": "2026-11-30T03:59:19Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-24T21:08:10Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "sybil-solutions/skill-distill",
-      "html_url": "https://github.com/sybil-solutions/skill-distill",
-      "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
+      "full_name": "NVIDIA/auto-ontology",
+      "html_url": "https://github.com/NVIDIA/auto-ontology",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 1067,
-      "forks_count": 99,
-      "created_at": "2026-11-21T01:43:00Z",
-      "pushed_at": "2026-11-21T03:48:01Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-24T13:54:05Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "TannerMidd/pi-pocket",
-      "html_url": "https://github.com/TannerMidd/pi-pocket",
-      "description": "A durable, multiplayer, mobile-first web app for Pi agents, built on Pi Durable",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agent",
-        "coding-agent",
-        "mobile",
-        "multiplayer",
-        "omarchy",
-        "pi",
-        "pi-durable",
-        "pwa",
-        "self-hosted"
-      ],
-      "stargazers_count": 920,
-      "forks_count": 102,
-      "created_at": "2026-10-04T02:29:57Z",
-      "pushed_at": "2026-11-30T04:02:17Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-24T21:17:10Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "botiverse/oar",
-      "html_url": "https://github.com/botiverse/oar",
-      "description": "oar (Open Agent Runtime): programming interface for all agent harnesses",
-      "language": "TypeScript",
-      "topics": [],
-      "stargazers_count": 811,
-      "forks_count": 43,
-      "created_at": "2026-08-05T06:55:45Z",
-      "pushed_at": "2026-11-30T03:00:13Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "yetone"
-      ],
-      "first_starred_at": "2026-11-27T09:44:55Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "SakanaAI/AI-Scientist-v3",
-      "html_url": "https://github.com/SakanaAI/AI-Scientist-v3",
-      "description": "The Agentic Scientist: Orchestrating Coding Agents for Automated Scientific (Co-)Discovery",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 800,
-      "forks_count": 103,
-      "created_at": "2026-10-11T13:20:48Z",
-      "pushed_at": "2026-11-20T16:33:28Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T04:49:50Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "mattzcarey/everystate",
-      "html_url": "https://github.com/mattzcarey/everystate",
-      "description": "lightening fast, formal verification engine",
-      "language": "Rust",
-      "topics": [],
-      "stargazers_count": 748,
-      "forks_count": 31,
-      "created_at": "2026-11-12T22:07:42Z",
-      "pushed_at": "2026-11-30T03:36:44Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-29T10:30:48Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "specular-org/Specular",
-      "html_url": "https://github.com/specular-org/Specular",
-      "description": "Specular: An agentic tool for finding deep bugs in system code using TLA+",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 726,
-      "forks_count": 76,
-      "created_at": "2025-06-15T01:46:07Z",
-      "pushed_at": "2026-11-29T11:05:25Z",
+      "stargazers_count": 19492,
+      "forks_count": 1783,
+      "created_at": "2026-04-27T21:45:56Z",
+      "pushed_at": "2026-12-07T03:39:10Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "yihong0618"
       ],
-      "first_starred_at": "2026-11-25T03:09:53Z",
+      "first_starred_at": "2026-11-30T08:34:30Z",
       "network_star_count": 1
     },
     {
-      "full_name": "eelbaz/Recursive-Self-Improving-Loopers",
-      "html_url": "https://github.com/eelbaz/Recursive-Self-Improving-Loopers",
-      "description": "Recursive Self Improving Loopers: Autonomous Multi-Generation Recursive Self-Improvement (SelfWrite) & Banach Fixed-Point Alignment for Looped MoE Transformers",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 620,
-      "forks_count": 88,
-      "created_at": "2026-11-25T20:14:03Z",
-      "pushed_at": "2026-11-27T00:17:55Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-27T09:07:26Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "Lakonik/LakonLab",
-      "html_url": "https://github.com/Lakonik/LakonLab",
-      "description": "Official implementation of pi-H3, AsymFlow, pi-Flow, GMFlow",
-      "language": "Python",
-      "topics": [
-        "diffusion-models",
-        "distillation",
-        "flow-matching",
-        "generative-ai",
-        "generative-model",
-        "image-generation",
-        "pixel",
-        "pytorch",
-        "text-to-image"
-      ],
-      "stargazers_count": 617,
-      "forks_count": 39,
-      "created_at": "2025-10-16T12:23:11Z",
-      "pushed_at": "2026-11-21T14:25:11Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-27T18:16:15Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "gokayfem/glsl-studies",
-      "html_url": "https://github.com/gokayfem/glsl-studies",
-      "description": "307 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
-      "language": "GLSL",
-      "topics": [
-        "computer-graphics",
-        "fragment-shader",
-        "glsl",
-        "procedural-generation",
-        "procedural-materials",
-        "raymarching",
-        "shaders",
-        "signed-distance-functions",
-        "volume-rendering",
-        "webgl2"
-      ],
-      "stargazers_count": 577,
-      "forks_count": 49,
-      "created_at": "2026-11-27T09:15:43Z",
-      "pushed_at": "2026-11-29T11:40:02Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-29T10:49:44Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks",
-      "html_url": "https://github.com/MiaAI-Lab/DeepSeek-v4.1-Flash-1017-2x-DGX-Sparks",
-      "description": "DeepSeek-V4.1-Flash-1017 EXL3 on 2x DGX Sparks with TensorFold",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 527,
-      "forks_count": 99,
-      "created_at": "2026-10-18T18:10:59Z",
-      "pushed_at": "2026-11-09T15:41:52Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T03:24:58Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "anomalyco/psychoscript",
-      "html_url": "https://github.com/anomalyco/psychoscript",
-      "description": "A confined JavaScript runtime for programs that call schema-described tools",
+      "full_name": "magnitudedev/magnitude",
+      "html_url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "topics": [],
-      "stargazers_count": 480,
-      "forks_count": 11,
-      "created_at": "2026-11-13T23:03:51Z",
-      "pushed_at": "2026-11-30T03:58:06Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T13:25:45Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "MiaAI-Lab/Qwen3.8-Flash-Next-Single-DGX-Spark-TensorFold",
-      "html_url": "https://github.com/MiaAI-Lab/Qwen3.8-Flash-Next-Single-DGX-Spark-TensorFold",
-      "description": "Qwen3.8 Flash Next on one DGX Spark (TensorFold)",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 465,
-      "forks_count": 63,
-      "created_at": "2026-09-29T04:51:21Z",
-      "pushed_at": "2026-11-18T22:13:11Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T03:21:53Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "Root0ne/gguf-radar",
-      "html_url": "https://github.com/Root0ne/gguf-radar",
-      "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
-      "language": "Python",
-      "topics": [
-        "ai-security",
-        "gguf",
-        "llm-security",
-        "malware-analysis",
-        "safetensors",
-        "supply-chain-security",
-        "yara"
-      ],
-      "stargazers_count": 429,
-      "forks_count": 43,
-      "created_at": "2026-11-27T16:43:35Z",
-      "pushed_at": "2026-11-29T23:34:14Z",
+      "stargazers_count": 10736,
+      "forks_count": 799,
+      "created_at": "2026-06-12T09:06:26Z",
+      "pushed_at": "2026-12-07T01:18:54Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-28T16:02:57Z",
+      "first_starred_at": "2026-12-07T02:02:53Z",
       "network_star_count": 1
     },
     {
-      "full_name": "tensorfish/squid5090",
-      "html_url": "https://github.com/tensorfish/squid5090",
-      "description": "Highly Optimized Inference Engine for Inkling Mini 2 on NVIDIA 5090",
-      "language": "Cuda",
+      "full_name": "llm-attacks/llm-attacks",
+      "html_url": "https://github.com/llm-attacks/llm-attacks",
+      "description": "Universal and Transferable Attacks on Aligned Language Models",
+      "language": "Python",
       "topics": [],
-      "stargazers_count": 275,
-      "forks_count": 34,
-      "created_at": "2026-11-23T06:39:43Z",
-      "pushed_at": "2026-11-25T21:44:17Z",
+      "stargazers_count": 4880,
+      "forks_count": 649,
+      "created_at": "2023-07-27T00:19:27Z",
+      "pushed_at": "2024-08-02T06:02:18Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-24T11:32:33Z",
+      "first_starred_at": "2026-12-04T02:12:21Z",
       "network_star_count": 1
     },
     {
-      "full_name": "ClickHouse/loom",
-      "html_url": "https://github.com/ClickHouse/loom",
-      "description": "Shared long-term memory, document search and a code index for AI agents, linked to your code. Memories point at the files and symbols they're about and surface when an agent edits them. MCP server, Claude Code and Codex plugins, SDKs. Self-hosted on ClickHouse.",
+      "full_name": "wafer-ai/gpu-perf-engineering-resources",
+      "html_url": "https://github.com/wafer-ai/gpu-perf-engineering-resources",
+      "description": "A curated resource list for learning AI performance engineering, from GPU fundamentals to production inference.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 4535,
+      "forks_count": 441,
+      "created_at": "2026-01-12T00:47:24Z",
+      "pushed_at": "2026-11-29T20:26:20Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T03:16:28Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "microsoft/FreeHand",
+      "html_url": "https://github.com/microsoft/FreeHand",
+      "description": "Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude Code, Gemini CLI, OpenCode, Pi and DeepSeek Harness, scoring highest at the lowest cost in every setting we ran.",
       "language": "Python",
       "topics": [
-        "agent-memory",
-        "agentic-memory",
+        "agent-harness",
+        "agentopt",
         "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "clickhouse",
-        "code-intelligence",
-        "code-search",
-        "codex",
-        "codex-plugin",
-        "document-search",
-        "gemini-cli-extension",
-        "knowledge-base",
-        "knowledge-factory",
-        "long-term-memory",
-        "mcp-server",
-        "multi-agent",
-        "rag",
-        "self-hosted",
-        "software-factory"
+        "cli",
+        "coding-agent",
+        "llm-agents",
+        "terminal-agent"
       ],
-      "stargazers_count": 253,
-      "forks_count": 41,
-      "created_at": "2026-10-08T12:50:03Z",
-      "pushed_at": "2026-11-30T00:40:27Z",
+      "stargazers_count": 3777,
+      "forks_count": 269,
+      "created_at": "2026-11-17T09:07:41Z",
+      "pushed_at": "2026-12-06T20:22:24Z",
       "archived": false,
       "fork": false,
       "starred_by": [
-        "alexey-milovidov"
+        "mrexodia"
       ],
-      "first_starred_at": "2026-11-24T21:12:52Z",
+      "first_starred_at": "2026-12-03T20:14:08Z",
       "network_star_count": 1
     },
     {
-      "full_name": "huacnlee/cargo",
-      "html_url": "https://github.com/huacnlee/cargo",
-      "description": "A fork of Cargo tuned for fast local builds and a bounded disk footprint",
+      "full_name": "trymirai/uzu",
+      "html_url": "https://github.com/trymirai/uzu",
+      "description": "A high-performance inference engine for AI models",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "high-performance",
+        "inference",
+        "llm",
+        "metal",
+        "rust",
+        "tts"
+      ],
+      "stargazers_count": 3561,
+      "forks_count": 258,
+      "created_at": "2025-06-23T21:55:11Z",
+      "pushed_at": "2026-12-06T21:55:01Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T00:41:19Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "tensorflow/tflite-micro",
+      "html_url": "https://github.com/tensorflow/tflite-micro",
+      "description": "Infrastructure to enable deployment of ML models to low-power resource-constrained embedded targets (including microcontrollers and digital signal processors).",
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 3177,
+      "forks_count": 1098,
+      "created_at": "2021-04-08T21:40:50Z",
+      "pushed_at": "2026-12-06T10:10:32Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T14:13:38Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "openai/mcpfs",
+      "html_url": "https://github.com/openai/mcpfs",
+      "description": "MCP Filesystem Tools",
       "language": "Rust",
       "topics": [],
-      "stargazers_count": 214,
+      "stargazers_count": 2621,
+      "forks_count": 145,
+      "created_at": "2026-12-01T22:52:12Z",
+      "pushed_at": "2026-12-01T22:52:24Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "simonw"
+      ],
+      "first_starred_at": "2026-12-05T03:00:54Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "zhu-xlab/GlobalBuildingAtlas",
+      "html_url": "https://github.com/zhu-xlab/GlobalBuildingAtlas",
+      "description": "GlobalBuildingAtlas: an open global and complete dataset of building polygons, heights and LoD1 3D models",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 2303,
+      "forks_count": 222,
+      "created_at": "2024-04-12T08:45:35Z",
+      "pushed_at": "2026-07-06T08:38:20Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "karminski"
+      ],
+      "first_starred_at": "2026-12-04T17:28:07Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "simplexai-labs/PolyStrata",
+      "html_url": "https://github.com/simplexai-labs/PolyStrata",
+      "description": "Run large AI models on your own PC: Qwen3.8-Flash-Next on Strata's engine, and GLM 5.3 Flash, DeepSeek V4 Flash, LFM2.5, Qwen3.6, Ornith 1.5, Gemma 4, Tiel Coder and MiniCPM-V on a second engine written for PolyStrata. One-click install for Windows and Linux, OpenAI/Anthropic API on localhost.",
+      "language": "C++",
+      "topics": [
+        "anthropic-api",
+        "cuda",
+        "gemma",
+        "gguf",
+        "glm",
+        "inference-engine",
+        "llm",
+        "local-llm",
+        "mixture-of-experts",
+        "openai-api",
+        "qwen",
+        "self-hosted",
+        "speculative-decoding"
+      ],
+      "stargazers_count": 2155,
+      "forks_count": 295,
+      "created_at": "2026-10-06T21:09:40Z",
+      "pushed_at": "2026-12-07T02:58:48Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T12:10:47Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Hinln/ARTEX",
+      "html_url": "https://github.com/Hinln/ARTEX",
+      "description": "ARTEX 源码备份：基于 Autumn-27/ARTEX v0.3.15，保留原始提交历史与 AGPL-3.0 许可证。",
+      "language": "Go",
+      "topics": [],
+      "stargazers_count": 1932,
+      "forks_count": 2424,
+      "created_at": "2026-10-08T11:00:36Z",
+      "pushed_at": "2026-10-08T11:06:03Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T02:21:18Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "ibelick/skills",
+      "html_url": "https://github.com/ibelick/skills",
+      "description": "Making things with agents.",
+      "language": "Markdown",
+      "topics": [
+        "skills"
+      ],
+      "stargazers_count": 1895,
+      "forks_count": 75,
+      "created_at": "2026-11-30T08:15:42Z",
+      "pushed_at": "2026-12-04T08:41:04Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-05T20:02:34Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "kwaroran/Risuai",
+      "html_url": "https://github.com/kwaroran/Risuai",
+      "description": "Make your own story. User-friendly software for LLM roleplaying",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "characters",
+        "chat",
+        "chatbot",
+        "claude",
+        "gemini",
+        "gpt",
+        "llama",
+        "llm",
+        "mcp",
+        "mcp-client",
+        "mistral",
+        "roleplay",
+        "tauri"
+      ],
+      "stargazers_count": 1894,
+      "forks_count": 369,
+      "created_at": "2023-04-12T13:08:52Z",
+      "pushed_at": "2026-12-06T00:45:03Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "karminski"
+      ],
+      "first_starred_at": "2026-12-06T23:10:24Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "kunobi-ninja/kache",
+      "html_url": "https://github.com/kunobi-ninja/kache",
+      "description": "Zero-copy, content-addressed Rust build cache for Rust, C/C++ and more. No copies, no wasted disk",
+      "language": "Rust",
+      "topics": [
+        "build-cache",
+        "caching",
+        "ci",
+        "developer-tools",
+        "hardlinks",
+        "rust",
+        "s3",
+        "zero-copy"
+      ],
+      "stargazers_count": 1863,
+      "forks_count": 101,
+      "created_at": "2026-02-15T19:43:57Z",
+      "pushed_at": "2026-12-07T00:19:08Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T19:54:56Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "ethz-spylab/agentdojo",
+      "html_url": "https://github.com/ethz-spylab/agentdojo",
+      "description": "A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.",
+      "language": "Python",
+      "topics": [
+        "benchmark",
+        "large-language-models",
+        "prompt-injection",
+        "security"
+      ],
+      "stargazers_count": 1103,
+      "forks_count": 301,
+      "created_at": "2024-02-29T10:47:28Z",
+      "pushed_at": "2026-06-02T10:01:31Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T15:32:12Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "LumineResearch/Lumine2",
+      "html_url": "https://github.com/LumineResearch/Lumine2",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 1036,
+      "forks_count": 121,
+      "created_at": "2026-11-30T13:16:58Z",
+      "pushed_at": "2026-12-07T04:08:09Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T16:12:30Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "NVIDIA/hyperflare-inference",
+      "html_url": "https://github.com/NVIDIA/hyperflare-inference",
+      "description": "",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 959,
+      "forks_count": 173,
+      "created_at": "2026-10-20T17:09:40Z",
+      "pushed_at": "2026-12-07T04:08:20Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "yihong0618"
+      ],
+      "first_starred_at": "2026-12-01T03:10:36Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "chrissotraidis/bluewake",
+      "html_url": "https://github.com/chrissotraidis/bluewake",
+      "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
+      "language": "C",
+      "topics": [
+        "android",
+        "game-port",
+        "gamecube",
+        "ios",
+        "ipad",
+        "ipados",
+        "iphone",
+        "linux",
+        "macos",
+        "padmint",
+        "static-recompilation",
+        "wind-waker",
+        "windows",
+        "zelda"
+      ],
+      "stargazers_count": 713,
+      "forks_count": 62,
+      "created_at": "2026-09-28T10:30:33Z",
+      "pushed_at": "2026-12-05T09:51:51Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T02:53:04Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "inclusionAI/Ming-3.0-tts",
+      "html_url": "https://github.com/inclusionAI/Ming-3.0-tts",
+      "description": "Ming-3.0-tts is an open-source TTS model family with 0.5B dense and 7.9B-A1.3B MoE variants, supporting multilingual speech, voice cloning, voice design, and natural-language control.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 706,
+      "forks_count": 87,
+      "created_at": "2026-10-19T07:03:25Z",
+      "pushed_at": "2026-11-19T09:30:25Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T13:31:40Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "jazzenchen/VibeAround",
+      "html_url": "https://github.com/jazzenchen/VibeAround",
+      "description": "Keep your AI coding agents around. Launch Claude Code, Codex CLI, Gemini CLI, Pi Agent, and more from one place — side by side, connected, reachable, and ready to work across web, mobile, and messaging.",
+      "language": "Rust",
+      "topics": [
+        "ai-agent",
+        "ai-tools",
+        "remote-execution",
+        "vibe-coding"
+      ],
+      "stargazers_count": 541,
+      "forks_count": 55,
+      "created_at": "2026-02-23T10:23:58Z",
+      "pushed_at": "2026-09-05T08:04:28Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "karminski"
+      ],
+      "first_starred_at": "2026-12-07T00:00:16Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "huskydoge/Awesome-Loop-Models",
+      "html_url": "https://github.com/huskydoge/Awesome-Loop-Models",
+      "description": "A curated list of papers and selected technical blogs on Loop Models.",
+      "language": "Python",
+      "topics": [
+        "attractors",
+        "awesome-list",
+        "iterative-methods",
+        "llms",
+        "loop-models",
+        "optimization-methods",
+        "papers",
+        "research-tool"
+      ],
+      "stargazers_count": 535,
+      "forks_count": 18,
+      "created_at": "2026-04-24T12:16:55Z",
+      "pushed_at": "2026-12-07T03:06:39Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T19:49:55Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "poseljacob/agentic-video-editor",
+      "html_url": "https://github.com/poseljacob/agentic-video-editor",
+      "description": "AI-powered video editor that turns raw footage and a creative brief into a polished ad using an ensemble of AI agents (Google Gemini + FFmpeg)",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 526,
+      "forks_count": 66,
+      "created_at": "2026-04-14T03:43:41Z",
+      "pushed_at": "2026-04-14T20:09:43Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T02:25:03Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "andyrdt/refusal_direction",
+      "html_url": "https://github.com/andyrdt/refusal_direction",
+      "description": "Code and results accompanying the paper \"Refusal in Language Models Is Mediated by a Single Direction\".",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 501,
+      "forks_count": 131,
+      "created_at": "2024-06-12T09:25:20Z",
+      "pushed_at": "2025-06-13T21:10:53Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T22:37:55Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "gameautoresearch/gameautoresearch.github.io",
+      "html_url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+      "description": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 479,
+      "forks_count": 33,
+      "created_at": "2026-11-22T02:24:56Z",
+      "pushed_at": "2026-12-02T22:30:01Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T20:02:40Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "tinybrowser-dev/tinybrowser",
+      "html_url": "https://github.com/tinybrowser-dev/tinybrowser",
+      "description": "A pretty tiny browser you can embed anywhere.",
+      "language": "Rust",
+      "topics": [
+        "browser",
+        "playwright",
+        "rust",
+        "wasm",
+        "webassembly",
+        "webdriver"
+      ],
+      "stargazers_count": 393,
+      "forks_count": 20,
+      "created_at": "2026-08-21T18:16:17Z",
+      "pushed_at": "2026-12-07T03:51:27Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "simonw"
+      ],
+      "first_starred_at": "2026-12-05T04:55:42Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "agiresearch/ASB",
+      "html_url": "https://github.com/agiresearch/ASB",
+      "description": "Agent Security Bench (ASB)",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 334,
+      "forks_count": 45,
+      "created_at": "2024-10-03T03:21:26Z",
+      "pushed_at": "2026-09-30T06:52:20Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T15:32:04Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "allenai/olmicro",
+      "html_url": "https://github.com/allenai/olmicro",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 324,
+      "forks_count": 31,
+      "created_at": "2026-11-21T19:28:13Z",
+      "pushed_at": "2026-12-01T02:45:24Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T03:16:06Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "scorbo2/TalkWithMe",
+      "html_url": "https://github.com/scorbo2/TalkWithMe",
+      "description": "Configurable AI chat with TTS/STT",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "stt",
+        "tts"
+      ],
+      "stargazers_count": 301,
+      "forks_count": 64,
+      "created_at": "2026-07-24T02:10:06Z",
+      "pushed_at": "2026-12-01T04:40:47Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T13:31:43Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Brandon04Gonzalez/p5r-android",
+      "html_url": "https://github.com/Brandon04Gonzalez/p5r-android",
+      "description": "Persona 5 Royal for Android: a native port that runs your own dump (the APK holds no game code or data)",
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 286,
+      "forks_count": 50,
+      "created_at": "2026-10-25T22:26:00Z",
+      "pushed_at": "2026-11-20T11:40:58Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T03:04:06Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Blackfrost-AI/Ablagent",
+      "html_url": "https://github.com/Blackfrost-AI/Ablagent",
+      "description": "Evidence-first, architecture-aware DWM research runtime and DWMIP protocol — extending abliteration/refusal-direction research. Synthetic reference runtime + real CPU executor for small dense HF checkpoints + the Inkling-2-Mini-Derisked worked example.",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "interpretability",
+        "refusal-direction"
+      ],
+      "stargazers_count": 252,
+      "forks_count": 68,
+      "created_at": "2026-11-24T03:04:28Z",
+      "pushed_at": "2026-12-05T21:42:44Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T22:37:59Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "saileaxh/cpueaxh",
+      "html_url": "https://github.com/saileaxh/cpueaxh",
+      "description": "Lightweight, dependency-free x86-64 CPU emulation library with Unicorn-like guest mode and direct host-memory execution.",
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 247,
+      "forks_count": 57,
+      "created_at": "2026-03-16T06:38:42Z",
+      "pushed_at": "2026-05-11T08:18:37Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T13:07:07Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "prime-radiant-inc/evener",
+      "html_url": "https://github.com/prime-radiant-inc/evener",
+      "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-calling across OpenAI, Anthropic, and Google models.",
+      "language": "Go",
+      "topics": [
+        "ai-agent",
+        "cli",
+        "coding-agent",
+        "go",
+        "llm"
+      ],
+      "stargazers_count": 235,
+      "forks_count": 28,
+      "created_at": "2026-02-10T05:44:12Z",
+      "pushed_at": "2026-12-07T04:05:43Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "simonw"
+      ],
+      "first_starred_at": "2026-12-04T21:32:48Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "PaulCombal/mw2-recompiled",
+      "html_url": "https://github.com/PaulCombal/mw2-recompiled",
+      "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+      "language": "Rust",
+      "topics": [
+        "call-of-duty",
+        "game",
+        "recompilation"
+      ],
+      "stargazers_count": 235,
+      "forks_count": 47,
+      "created_at": "2026-09-26T15:23:06Z",
+      "pushed_at": "2026-12-06T18:52:56Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T02:58:42Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "botiverse/bottega",
+      "html_url": "https://github.com/botiverse/bottega",
+      "description": "An AI agent whose state lives in apps, not in its context: the context is a screen of app windows, rebuilt from them at will, so it never needs compressing.",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "agent-harness",
+        "ai-agents",
+        "context-engineering",
+        "llm",
+        "typescript"
+      ],
+      "stargazers_count": 230,
+      "forks_count": 16,
+      "created_at": "2026-08-27T17:11:42Z",
+      "pushed_at": "2026-12-01T17:28:22Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "yetone"
+      ],
+      "first_starred_at": "2026-11-30T18:54:09Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "justrach/nanoattention",
+      "html_url": "https://github.com/justrach/nanoattention",
+      "description": "Native Zig and Metal inference for Flint with checked execution contracts",
+      "language": "Zig",
+      "topics": [],
+      "stargazers_count": 223,
       "forks_count": 14,
-      "created_at": "2026-10-28T14:03:39Z",
-      "pushed_at": "2026-11-17T12:37:04Z",
+      "created_at": "2026-11-20T00:34:00Z",
+      "pushed_at": "2026-12-05T18:31:57Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-11-30T22:45:37Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "pgarba/kraftwerk",
+      "html_url": "https://github.com/pgarba/kraftwerk",
+      "description": "An MLIR-based lifter and deobfuscator for obfuscated code (x86-64, i386, AArch64, ARMv7, Android DEX, JavaScript).",
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 212,
+      "forks_count": 14,
+      "created_at": "2026-12-02T16:59:26Z",
+      "pushed_at": "2026-12-06T21:28:44Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-05T16:47:33Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "alesha-pro/Strata",
+      "html_url": "https://github.com/alesha-pro/Strata",
+      "description": "Optimized CUDA sm_86 Strata fork for Qwen4-35B-A3B on 1x/2x RTX 3090: 1,039 tok/s solo + 256K int8 KV + DFlash 2 + 1,072 tok/s batching + native GSQ-RCO IQ2/IQ3 kernels",
+      "language": "C++",
+      "topics": [
+        "cuda",
+        "dflash2",
+        "gguf",
+        "gsq-rco",
+        "inference",
+        "moe",
+        "qwen4",
+        "rtx-3090",
+        "strata",
+        "uncensored"
+      ],
+      "stargazers_count": 205,
+      "forks_count": 28,
+      "created_at": "2026-10-20T07:09:06Z",
+      "pushed_at": "2026-12-06T13:16:28Z",
       "archived": false,
       "fork": true,
       "starred_by": [
-        "ouyangzhiping"
+        "mrexodia"
       ],
-      "first_starred_at": "2026-11-26T10:43:58Z",
+      "first_starred_at": "2026-12-02T01:25:45Z",
       "network_star_count": 1
     },
     {
-      "full_name": "1337isnot1337/solved-conjectures",
-      "html_url": "https://github.com/1337isnot1337/solved-conjectures",
-      "description": "math drop, curated by myself and 6.2-astra",
-      "language": "Lean",
+      "full_name": "turbo-tan/tqllm",
+      "html_url": "https://github.com/turbo-tan/tqllm",
+      "description": "Fast C++ LLM inference engine for NVIDIA GPUs (CUDA) and Apple Silicon (Metal): Qwen, Inkling-2-Mini, MiniMax and GLM with TurboQuant weights, exact speculative decoding and an OpenAI-compatible server",
+      "language": "C++",
       "topics": [
-        "conjectures",
-        "counterexamples",
-        "formal-verification",
-        "lean4",
-        "mathematical-proofs",
-        "mathematics",
-        "mathlib",
-        "number-theory",
-        "theorem-proving"
+        "apple-silicon",
+        "cuda",
+        "dgx-spark",
+        "gguf",
+        "llm-inference",
+        "metal",
+        "openai-compatible",
+        "quantization",
+        "qwen",
+        "speculative-decoding"
       ],
-      "stargazers_count": 206,
-      "forks_count": 104,
-      "created_at": "2026-11-18T04:08:08Z",
-      "pushed_at": "2026-11-30T04:03:03Z",
+      "stargazers_count": 201,
+      "forks_count": 24,
+      "created_at": "2026-10-02T09:18:53Z",
+      "pushed_at": "2026-12-06T23:24:05Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-25T01:24:49Z",
+      "first_starred_at": "2026-11-30T22:55:14Z",
       "network_star_count": 1
     },
     {
-      "full_name": "Picom-code/pico-dgx-ds4",
-      "html_url": "https://github.com/Picom-code/pico-dgx-ds4",
-      "description": "DeepSeek V4.1 Flash on 4x DGX Spark: 90/144 tok/s chat/code single-user, 376 tok/s at 16 distinct users, 1M context, images. Fork of blaesus/dsgx10.",
+      "full_name": "uiuc-kang-lab/InjecAgent",
+      "html_url": "https://github.com/uiuc-kang-lab/InjecAgent",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 195,
+      "forks_count": 41,
+      "created_at": "2024-02-20T04:00:06Z",
+      "pushed_at": "2024-07-02T05:39:24Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T15:32:09Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "TFboy1/oh-my-minimaxh3-director",
+      "html_url": "https://github.com/TFboy1/oh-my-minimaxh3-director",
+      "description": "MiniMax H3 驱动的全自动 AI 视频导演流水线——自动分镜、工作流分配、参数确认、批量生成、剪映一键拼合。",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 191,
+      "forks_count": 24,
+      "created_at": "2026-08-13T05:55:07Z",
+      "pushed_at": "2026-08-16T07:49:34Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "karminski"
+      ],
+      "first_starred_at": "2026-12-06T05:59:41Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "ericflo/webgpu-virtual-mesh",
+      "html_url": "https://github.com/ericflo/webgpu-virtual-mesh",
+      "description": "Zero-server virtualized micro-LOD geometry engine for WebGPU — 100M+ triangles over static HTTP/2 Range requests",
+      "language": "TypeScript",
+      "topics": [],
+      "stargazers_count": 190,
+      "forks_count": 15,
+      "created_at": "2026-12-03T01:39:02Z",
+      "pushed_at": "2026-12-05T22:37:31Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mholt"
+      ],
+      "first_starred_at": "2026-12-06T17:27:21Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "aels/redcat",
+      "html_url": "https://github.com/aels/redcat",
+      "description": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For authorized security testing only.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 190,
+      "forks_count": 52,
+      "created_at": "2026-12-01T13:51:58Z",
+      "pushed_at": "2026-12-06T23:24:30Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T02:34:44Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "alexandrasouly/strongreject",
+      "html_url": "https://github.com/alexandrasouly/strongreject",
+      "description": "Repository for \"StrongREJECT for Empty Jailbreaks\" paper",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "stargazers_count": 164,
+      "forks_count": 9,
+      "created_at": "2024-02-10T13:24:41Z",
+      "pushed_at": "2024-11-03T12:39:45Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T02:12:16Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "VrKosachev/Solis",
+      "html_url": "https://github.com/VrKosachev/Solis",
+      "description": "C++ engine with a bindless RHI (Vulkan, Direct3D 12), frame graph, deferred PBR, HLSL, ray tracing, geometry streaming, DLSS",
+      "language": "C++",
+      "topics": [
+        "ddgi",
+        "directx12",
+        "dlss",
+        "dx12",
+        "engine",
+        "game-engine",
+        "global-illumination",
+        "gpu-driven-rendering",
+        "graphics-engine",
+        "mesh-shaders",
+        "meshlets",
+        "nanite",
+        "path-tracing",
+        "raytracing",
+        "real-time-rendering",
+        "renderer",
+        "rendering-engine",
+        "restir",
+        "virtual-geometry",
+        "vulkan"
+      ],
+      "stargazers_count": 107,
+      "forks_count": 11,
+      "created_at": "2024-02-26T15:37:18Z",
+      "pushed_at": "2026-12-03T18:41:06Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mholt"
+      ],
+      "first_starred_at": "2026-12-04T05:50:05Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "SaFo-Lab/AgentDyn",
+      "html_url": "https://github.com/SaFo-Lab/AgentDyn",
+      "description": "The official implementation of the paper \"AgentDyn: Are Your Agent Security Defenses Deployable in Real-World Dynamic Environments?\"",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 101,
+      "forks_count": 15,
+      "created_at": "2026-01-29T04:13:45Z",
+      "pushed_at": "2026-05-19T21:56:31Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T15:35:41Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "kindlingai/tessera",
+      "html_url": "https://github.com/kindlingai/tessera",
+      "description": "A multi-platform inference engine (Metal, ROCm, CUDA, CPU) in Rust",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 99,
+      "forks_count": 16,
+      "created_at": "2026-11-09T13:45:02Z",
+      "pushed_at": "2026-12-07T04:08:05Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "ouyangzhiping"
+      ],
+      "first_starred_at": "2026-12-03T12:58:29Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "kindlingai/gr8",
+      "html_url": "https://github.com/kindlingai/gr8",
+      "description": "A from-scratch CUDA inference engine for local AI on consumer hardware",
       "language": "Cuda",
       "topics": [
         "cuda",
         "deepseek",
         "dgx-spark",
+        "gb10",
+        "glm",
         "inference-engine",
         "llm-inference",
-        "local-llm",
-        "multi-node",
-        "openai-api",
         "rdma",
-        "roce"
+        "tensor-parallel"
       ],
-      "stargazers_count": 198,
-      "forks_count": 37,
-      "created_at": "2026-11-05T14:44:32Z",
-      "pushed_at": "2026-11-20T15:07:32Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T03:25:23Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "MiaAI-Lab/GLM-5.3-Flash-DGX-Sparks-1104",
-      "html_url": "https://github.com/MiaAI-Lab/GLM-5.3-Flash-DGX-Sparks-1104",
-      "description": "GLM-5.3-Flash on DGX Sparks (ver 1104) with TensorFold",
-      "language": "Shell",
-      "topics": [],
-      "stargazers_count": 181,
-      "forks_count": 44,
-      "created_at": "2026-11-04T11:54:11Z",
-      "pushed_at": "2026-11-21T18:39:00Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T03:24:50Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "msuiche/weightless",
-      "html_url": "https://github.com/msuiche/weightless",
-      "description": "Abliteration without the weights — projective refusal steering as a GLP vector + fail-closed boot hotfix. ",
-      "language": "Python",
-      "topics": [
-        "inference"
-      ],
-      "stargazers_count": 172,
-      "forks_count": 17,
-      "created_at": "2026-08-17T07:09:10Z",
-      "pushed_at": "2026-11-26T16:35:48Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-25T14:43:36Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "ashhart/Cortheon",
-      "html_url": "https://github.com/ashhart/Cortheon",
-      "description": "A lightweight runtime that helps a small local model reason, discover, and complete work like a frontier model.",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 147,
-      "forks_count": 21,
-      "created_at": "2026-08-24T14:05:57Z",
-      "pushed_at": "2026-11-28T18:20:37Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T13:30:44Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "Tencent-Hunyuan/Hy-MT3",
-      "html_url": "https://github.com/Tencent-Hunyuan/Hy-MT3",
-      "description": "",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 135,
-      "forks_count": 11,
-      "created_at": "2026-11-13T08:17:25Z",
-      "pushed_at": "2026-11-27T09:47:42Z",
+      "stargazers_count": 95,
+      "forks_count": 24,
+      "created_at": "2026-10-10T16:50:01Z",
+      "pushed_at": "2026-12-03T12:16:27Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-24T18:00:16Z",
+      "first_starred_at": "2026-12-04T00:24:18Z",
       "network_star_count": 1
     },
     {
-      "full_name": "youssefnoob003/SindriKit",
-      "html_url": "https://github.com/youssefnoob003/SindriKit",
-      "description": "A foundational C library for building operationally credible offensive capabilities",
-      "language": "C",
+      "full_name": "Megla123/Scream-P100",
+      "html_url": "https://github.com/Megla123/Scream-P100",
+      "description": "😱 Big MoE models on two old Tesla P100s. Qwen4-35B-A3B: 145 tok/s writing, 1,681 reading, 768k, and 4 chats at once at 215 tok/s on q4e, our own engine. Inkling 2 Mini on ink2, also from scratch (97 / 1,031). Flash-Next 125B and Edge0-145B at 512k on a P100 port of Strata's split engine. Exact answers, OpenAI-compatible API.",
+      "language": "Cuda",
       "topics": [
-        "cybersecurity",
-        "exploit-development",
-        "infosec",
-        "malware-development",
-        "windows-internals"
-      ],
-      "stargazers_count": 134,
-      "forks_count": 16,
-      "created_at": "2026-06-22T11:37:24Z",
-      "pushed_at": "2026-11-28T09:29:33Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-26T22:20:26Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "ant4g0nist/pyre",
-      "html_url": "https://github.com/ant4g0nist/pyre",
-      "description": "Ghidra decompiler in your browser",
-      "language": "TypeScript",
-      "topics": [],
-      "stargazers_count": 133,
-      "forks_count": 6,
-      "created_at": "2026-05-04T08:47:50Z",
-      "pushed_at": "2026-05-04T18:21:11Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-23T10:17:32Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "XtrComSu/xt-forge",
-      "html_url": "https://github.com/XtrComSu/xt-forge",
-      "description": "Local agent workbench in Rust, Go, and Python for call-graph context, AST correctness auditing, binary diffing, CVE intel, and sub-1KB MCP routing.",
-      "language": "Python",
-      "topics": [
-        "agent-tools",
-        "cve",
-        "golang",
-        "mcp",
-        "python",
-        "reverse-engineering",
-        "rust",
-        "security-research",
-        "xt-oss"
-      ],
-      "stargazers_count": 131,
-      "forks_count": 13,
-      "created_at": "2026-10-19T20:14:08Z",
-      "pushed_at": "2026-11-24T07:26:45Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-25T11:09:40Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "face-hh/eblan",
-      "html_url": "https://github.com/face-hh/eblan",
-      "description": "A chatbot trained on Counter-Strike 2 game chat, plus the toxicity benchmark and training pipeline behind it.",
-      "language": "Python",
-      "topics": [
-        "benchmark",
-        "chatbot",
-        "counter-strike-2",
-        "cs2",
-        "dpo",
-        "fine-tuning",
-        "llm",
-        "lora",
+        "cuda",
+        "gguf",
+        "homelab",
+        "inkling",
+        "inkling-2",
+        "llm-inference",
+        "local-llm",
+        "maxwell",
+        "mixture-of-experts",
+        "nvidia",
+        "openai-compatible",
+        "p100",
+        "pascal",
         "qwen",
-        "toxicity"
+        "qwen4",
+        "speculative-decoding",
+        "tesla-m40",
+        "tesla-p100",
+        "thinking-machines"
       ],
-      "stargazers_count": 122,
-      "forks_count": 6,
-      "created_at": "2026-10-25T20:10:06Z",
-      "pushed_at": "2026-11-29T17:53:01Z",
+      "stargazers_count": 74,
+      "forks_count": 23,
+      "created_at": "2026-11-12T17:32:33Z",
+      "pushed_at": "2026-12-06T07:29:44Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-26T01:19:30Z",
+      "first_starred_at": "2026-12-05T17:08:56Z",
       "network_star_count": 1
     },
     {
-      "full_name": "actual-computer/toks",
-      "html_url": "https://github.com/actual-computer/toks",
-      "description": "exact tokenizers ids, as fast as the hardware allows",
-      "language": "C",
+      "full_name": "valeria-org/architectura",
+      "html_url": "https://github.com/valeria-org/architectura",
+      "description": "Standalone, IR-agnostic instruction-semantics framework for machine code and VM bytecode",
+      "language": "Rust",
       "topics": [
-        "assembly",
-        "avx2",
-        "bpe",
-        "c",
-        "huggingface",
-        "neon",
-        "sentencepiece",
-        "simd",
-        "tokenizer",
-        "wordpiece"
+        "arm64",
+        "binary-analysis",
+        "emulation",
+        "evm",
+        "lifting",
+        "rust",
+        "semantics",
+        "webassembly",
+        "x86-64"
       ],
-      "stargazers_count": 120,
+      "stargazers_count": 63,
+      "forks_count": 2,
+      "created_at": "2026-12-01T20:12:17Z",
+      "pushed_at": "2026-12-04T14:59:18Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T00:21:46Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "MiaAI-Lab/exl3-fast-quant",
+      "html_url": "https://github.com/MiaAI-Lab/exl3-fast-quant",
+      "description": "Bit-exact CUDA & Python speedups for ExLlamaV3 (EXL3) quantization (1.8x-2.5x faster, zero quality regression)",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 60,
       "forks_count": 10,
-      "created_at": "2026-10-05T11:05:20Z",
-      "pushed_at": "2026-11-05T15:35:05Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T14:12:51Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "shaydex-codes/outonparole",
-      "html_url": "https://github.com/shaydex-codes/outonparole",
-      "description": "Small open-world crime game in C and raylib",
-      "language": "C",
-      "topics": [],
-      "stargazers_count": 116,
-      "forks_count": 28,
-      "created_at": "2026-11-23T09:16:20Z",
-      "pushed_at": "2026-11-23T09:16:33Z",
+      "created_at": "2026-12-03T06:32:50Z",
+      "pushed_at": "2026-12-03T08:32:41Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T02:06:08Z",
+      "first_starred_at": "2026-12-03T18:18:20Z",
       "network_star_count": 1
     },
     {
-      "full_name": "nicobailon/pi-cached-compaction",
-      "html_url": "https://github.com/nicobailon/pi-cached-compaction",
-      "description": "Pi compaction that reads the conversation's prompt cache, with a cache-expiry timer",
-      "language": "TypeScript",
-      "topics": [],
-      "stargazers_count": 114,
-      "forks_count": 6,
-      "created_at": "2026-10-21T07:33:03Z",
-      "pushed_at": "2026-10-24T06:00:38Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-24T00:35:08Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "DimitriFourny/fast-decomp",
-      "html_url": "https://github.com/DimitriFourny/fast-decomp",
-      "description": "Ultrafast x86-64 decompiler",
+      "full_name": "msuiche/nanokrnl",
+      "html_url": "https://github.com/msuiche/nanokrnl",
+      "description": "The end of an era",
       "language": "Rust",
       "topics": [],
-      "stargazers_count": 111,
-      "forks_count": 10,
-      "created_at": "2026-11-26T08:03:46Z",
-      "pushed_at": "2026-11-29T16:55:38Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-30T00:29:25Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "lukasalthoff/scinet",
-      "html_url": "https://github.com/lukasalthoff/scinet",
-      "description": "SciNET: An O*NET for Science — Task Database for Scientific Research",
-      "language": "TeX",
-      "topics": [],
-      "stargazers_count": 96,
-      "forks_count": 16,
-      "created_at": "2026-03-21T00:58:11Z",
-      "pushed_at": "2026-11-26T17:31:49Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-25T03:15:19Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "mkultraware/accuretta",
-      "html_url": "https://github.com/mkultraware/accuretta",
-      "description": "A sovereign, zero-trust local AI agent and micro-IDE.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "desktop-app",
-        "gguf",
-        "llama-cpp",
-        "llm",
-        "local-ai",
-        "mcp",
-        "offline-ai",
-        "privacy",
-        "python",
-        "self-hosted",
-        "zero-trust"
-      ],
-      "stargazers_count": 90,
-      "forks_count": 8,
-      "created_at": "2026-04-09T21:34:35Z",
-      "pushed_at": "2026-11-25T02:14:06Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-25T11:20:12Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold",
-      "html_url": "https://github.com/MiaAI-Lab/Inkling-2-Mini-DGX-Spark-TensorFold",
-      "description": "Inkling 2 Mini on one DGX Spark (TensorFold)",
-      "language": "Shell",
-      "topics": [],
-      "stargazers_count": 85,
-      "forks_count": 10,
-      "created_at": "2026-11-24T10:21:21Z",
-      "pushed_at": "2026-11-29T15:55:37Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "ouyangzhiping"
-      ],
-      "first_starred_at": "2026-11-27T03:22:02Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "hgarrereyn/STITCHplusplus",
-      "html_url": "https://github.com/hgarrereyn/STITCHplusplus",
-      "description": "STITCH++: automatic, expressive, and scalable fuzzing",
-      "language": "C++",
-      "topics": [
-        "agent",
-        "api-testing",
-        "fuzzing",
-        "fuzzing-framework",
-        "fuzzing-tool"
-      ],
-      "stargazers_count": 53,
+      "stargazers_count": 58,
       "forks_count": 7,
-      "created_at": "2026-11-20T11:07:29Z",
-      "pushed_at": "2026-11-27T17:32:55Z",
+      "created_at": "2026-06-29T03:14:58Z",
+      "pushed_at": "2026-07-29T09:18:47Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-27T20:13:51Z",
+      "first_starred_at": "2026-12-04T00:26:07Z",
       "network_star_count": 1
     },
     {
-      "full_name": "0x90sh/hidden-in-plain-code",
-      "html_url": "https://github.com/0x90sh/hidden-in-plain-code",
-      "description": "Hidden in Plain Code (HIPC) defeats frontier AI (GPT-6.x Sol, Opus 5.5) by planting backdoors in code it never reads.  Semester thesis, FH OST Switzerland.",
-      "language": "",
+      "full_name": "drost-ai/finetune-inkling-2-mini",
+      "html_url": "https://github.com/drost-ai/finetune-inkling-2-mini",
+      "description": "Agent Skill for fine-tuning Thinking Machines' Inkling 2 Mini (26B-A3B) with LoRA on Tinker and shipping it. The recipe behind Tess-4.5-26B-A3B.",
+      "language": "Python",
       "topics": [],
-      "stargazers_count": 47,
-      "forks_count": 0,
-      "created_at": "2026-11-26T20:43:37Z",
-      "pushed_at": "2026-11-27T14:33:34Z",
+      "stargazers_count": 48,
+      "forks_count": 4,
+      "created_at": "2026-11-30T19:24:40Z",
+      "pushed_at": "2026-11-30T19:26:53Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T14:01:30Z",
+      "first_starred_at": "2026-11-30T22:48:51Z",
       "network_star_count": 1
     },
     {
-      "full_name": "SqueezeAILab/2DSD",
-      "html_url": "https://github.com/SqueezeAILab/2DSD",
-      "description": "2DSD: Two-Dimensional Speculative Decoding for Looped Language Models",
+      "full_name": "milankovo/insn-override",
+      "html_url": "https://github.com/milankovo/insn-override",
+      "description": "",
       "language": "Python",
       "topics": [],
       "stargazers_count": 41,
-      "forks_count": 2,
-      "created_at": "2026-11-11T05:34:47Z",
-      "pushed_at": "2026-11-29T23:04:15Z",
+      "forks_count": 1,
+      "created_at": "2026-11-30T00:46:03Z",
+      "pushed_at": "2026-11-30T00:46:29Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-24T18:06:10Z",
+      "first_starred_at": "2026-11-30T08:29:58Z",
       "network_star_count": 1
     },
     {
-      "full_name": "fzakaria/borrir",
-      "html_url": "https://github.com/fzakaria/borrir",
-      "description": "A borrow checker, zero-libc stdlib, and bitcode package manager for raw LLVM IR",
+      "full_name": "j-geuter/Jeff",
+      "html_url": "https://github.com/j-geuter/Jeff",
+      "description": "Repository for serving models from the Jeff family",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 35,
+      "forks_count": 6,
+      "created_at": "2026-10-08T22:33:14Z",
+      "pushed_at": "2026-11-28T12:01:55Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T02:03:17Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "codepdbh/revc-android-port-evolved",
+      "html_url": "https://github.com/codepdbh/revc-android-port-evolved",
+      "description": "Reverse engineering the classic GTA Vice City game",
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 34,
+      "forks_count": 9,
+      "created_at": "2026-09-04T18:49:34Z",
+      "pushed_at": "2026-10-22T14:11:04Z",
+      "archived": false,
+      "fork": true,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T03:06:59Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "HimitsuShell/HimitsuObfuscator",
+      "html_url": "https://github.com/HimitsuShell/HimitsuObfuscator",
+      "description": "Whitelist-driven C/C++ obfuscator on LLVM 17 (GPL-free)",
+      "language": "C",
+      "topics": [
+        "c",
+        "compiler",
+        "cpp",
+        "linux",
+        "llvm",
+        "musl",
+        "obfuscator",
+        "obfuscator-llvm",
+        "ollvm",
+        "reverse-engineering",
+        "security"
+      ],
+      "stargazers_count": 33,
+      "forks_count": 5,
+      "created_at": "2026-07-27T00:58:18Z",
+      "pushed_at": "2026-12-02T15:37:31Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T10:28:59Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "stvemillertime/staticbench",
+      "html_url": "https://github.com/stvemillertime/staticbench",
+      "description": "Static malware analysis + detection workbench using YARA, FLOSS, Capa and your local coding agent.",
+      "language": "Go",
+      "topics": [
+        "malware-detection",
+        "mandiant-capa",
+        "strings",
+        "yara-x"
+      ],
+      "stargazers_count": 28,
+      "forks_count": 2,
+      "created_at": "2026-12-01T19:43:57Z",
+      "pushed_at": "2026-12-05T17:50:39Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-05T22:12:26Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Karib0u/binfera",
+      "html_url": "https://github.com/Karib0u/binfera",
+      "description": "Drop any binary, get decompiled C, ATT&CK capabilities, code-origin attribution, and binary diffs in seconds, 100% locally in your browser or desktop, zero upload.",
+      "language": "Rust",
+      "topics": [
+        "binary-analysis",
+        "capa",
+        "decompiler",
+        "dfir",
+        "ghidra",
+        "malware-analysis",
+        "mcp",
+        "reverse-engineering",
+        "rust",
+        "static-analysis",
+        "tauri",
+        "webassembly"
+      ],
+      "stargazers_count": 27,
+      "forks_count": 0,
+      "created_at": "2026-11-16T13:11:40Z",
+      "pushed_at": "2026-12-06T21:16:55Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T10:39:33Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "adybag14-cyber/Abliteration",
+      "html_url": "https://github.com/adybag14-cyber/Abliteration",
+      "description": "The most complete abliteration handbook on the internet: every method, setup, bleeding-edge technique, and script for LLM refusal-direction surgery.",
+      "language": "Python",
+      "topics": [
+        "abliteration",
+        "heretic",
+        "interpretability",
+        "llm"
+      ],
+      "stargazers_count": 25,
+      "forks_count": 1,
+      "created_at": "2026-06-12T23:25:06Z",
+      "pushed_at": "2026-12-06T15:52:20Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T22:33:55Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Lexsi-Labs/AuditKIT",
+      "html_url": "https://github.com/Lexsi-Labs/AuditKIT",
+      "description": "",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 22,
+      "forks_count": 13,
+      "created_at": "2026-09-16T03:43:15Z",
+      "pushed_at": "2026-12-06T08:56:56Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T02:20:42Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "bkerler/emu-rpc",
+      "html_url": "https://github.com/bkerler/emu-rpc",
+      "description": "Emulation Framework with AI RPC support",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 19,
+      "forks_count": 0,
+      "created_at": "2026-12-05T15:31:20Z",
+      "pushed_at": "2026-12-05T18:21:24Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-05T23:02:43Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "GodGMN/tintero",
+      "html_url": "https://github.com/GodGMN/tintero",
+      "description": "Local inference server for open-weight LLMs on NVIDIA, AMD, and Apple Silicon, across Linux, Windows, and macOS.",
+      "language": "Cuda",
+      "topics": [
+        "amd",
+        "cuda",
+        "gfx1100",
+        "hip",
+        "inkling",
+        "llm-inference",
+        "mixture-of-experts",
+        "nvidia",
+        "rocm"
+      ],
+      "stargazers_count": 19,
+      "forks_count": 5,
+      "created_at": "2026-11-21T18:18:08Z",
+      "pushed_at": "2026-12-07T03:54:19Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-05T16:35:15Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "xhOwenMa/AutoDojo",
+      "html_url": "https://github.com/xhOwenMa/AutoDojo",
+      "description": "Code for \"AutoDojo: A Generative Benchmark for Evaluating Prompt Injection Defenses in LLM Agents\"",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 18,
+      "forks_count": 7,
+      "created_at": "2026-06-11T17:59:28Z",
+      "pushed_at": "2026-09-29T15:05:30Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-02T15:35:40Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "valeria-org/taroo",
+      "html_url": "https://github.com/valeria-org/taroo",
+      "description": "An experimental proof-of-concept LLVM recompiler for architectura",
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 17,
+      "forks_count": 2,
+      "created_at": "2026-11-12T18:01:14Z",
+      "pushed_at": "2026-12-06T06:30:56Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T04:51:42Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "kernullist/analysis-by-hand",
+      "html_url": "https://github.com/kernullist/analysis-by-hand",
+      "description": "Hands-on security analysis courses for beginners who want to learn to do it themselves.",
+      "language": "",
+      "topics": [],
+      "stargazers_count": 13,
+      "forks_count": 0,
+      "created_at": "2026-12-05T04:08:11Z",
+      "pushed_at": "2026-12-05T04:54:29Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-05T11:28:08Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "YuanBoXie/DeepRefusal",
+      "html_url": "https://github.com/YuanBoXie/DeepRefusal",
+      "description": "[EMNLP2025 Findings] Beyond Surface Alignment: Rebuilding LLMs Safety Mechanism via Probabilistically Ablating Refusal Direction",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 12,
+      "forks_count": 0,
+      "created_at": "2025-09-17T15:29:33Z",
+      "pushed_at": "2026-04-09T14:13:21Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T22:38:18Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "thefullctx/bare-engine",
+      "html_url": "https://github.com/thefullctx/bare-engine",
+      "description": "Blackwell Accelerated Runtime Engine — Pure Rust + sm_121a CUDA for NVIDIA GB10",
       "language": "Rust",
       "topics": [],
-      "stargazers_count": 38,
+      "stargazers_count": 11,
       "forks_count": 1,
-      "created_at": "2026-11-28T01:56:25Z",
-      "pushed_at": "2026-11-28T21:49:15Z",
-      "archived": false,
-      "fork": false,
-      "starred_by": [
-        "mrexodia"
-      ],
-      "first_starred_at": "2026-11-28T13:59:47Z",
-      "network_star_count": 1
-    },
-    {
-      "full_name": "MiaAI-Lab/GLM-5.3-DERISKED-Cyber-DGX-Sparks-TensorFold",
-      "html_url": "https://github.com/MiaAI-Lab/GLM-5.3-DERISKED-Cyber-DGX-Sparks-TensorFold",
-      "description": "GLM-5.3 for DGX Sparks /w DERISKED (Cyber) Lane",
-      "language": "Shell",
-      "topics": [],
-      "stargazers_count": 14,
-      "forks_count": 7,
-      "created_at": "2026-11-24T09:59:36Z",
-      "pushed_at": "2026-11-29T23:37:33Z",
+      "created_at": "2026-12-02T08:30:48Z",
+      "pushed_at": "2026-12-03T19:48:01Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "ouyangzhiping"
       ],
-      "first_starred_at": "2026-11-27T03:25:15Z",
+      "first_starred_at": "2026-12-03T12:56:14Z",
       "network_star_count": 1
     },
     {
-      "full_name": "zhaoc5/DyMoE",
-      "html_url": "https://github.com/zhaoc5/DyMoE",
-      "description": "[CVPR 2026] Official implementation of \"On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models\"",
-      "language": "Python",
-      "topics": [],
-      "stargazers_count": 8,
-      "forks_count": 1,
-      "created_at": "2026-03-16T14:08:51Z",
-      "pushed_at": "2026-09-04T07:15:38Z",
+      "full_name": "doveide/dove",
+      "html_url": "https://github.com/doveide/dove",
+      "description": "The code editor with an agent team built in. Native, written in Rust, free and open source.",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "code-editor",
+        "coding-agent",
+        "gpui",
+        "ide",
+        "llm",
+        "rust",
+        "windows"
+      ],
+      "stargazers_count": 11,
+      "forks_count": 2,
+      "created_at": "2026-12-01T23:30:12Z",
+      "pushed_at": "2026-12-07T02:53:26Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T01:22:44Z",
+      "first_starred_at": "2026-12-03T20:33:42Z",
       "network_star_count": 1
     },
     {
-      "full_name": "Azcar15/Arcan",
-      "html_url": "https://github.com/Azcar15/Arcan",
-      "description": "Custom native AMD HIP (RDNA3 / gfx1100) inference engine for Inkling-2-Mini IQ4_NL — 144.6 tok/s decode & 5,000+ tok/s WMMA prefill on RX 7900 XT",
+      "full_name": "CyberLifeYT/mw2-crossplay",
+      "html_url": "https://github.com/CyberLifeYT/mw2-crossplay",
+      "description": "MW2 (2009) Xbox 360 recompiled natively for PC (Windows/Linux) + Android (ARM64), with working local/LAN multiplayer and PC-Android crossplay over system-link. Bring your own v1.0.557 disc — no game files included.",
       "language": "C++",
       "topics": [],
-      "stargazers_count": 6,
-      "forks_count": 0,
-      "created_at": "2026-11-25T04:24:43Z",
-      "pushed_at": "2026-11-29T05:24:20Z",
+      "stargazers_count": 11,
+      "forks_count": 2,
+      "created_at": "2026-10-13T01:52:18Z",
+      "pushed_at": "2026-10-14T23:21:11Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T01:07:30Z",
+      "first_starred_at": "2026-12-02T02:56:31Z",
       "network_star_count": 1
     },
     {
-      "full_name": "knapcio/inkling-2-mini-spark-bench",
-      "html_url": "https://github.com/knapcio/inkling-2-mini-spark-bench",
-      "description": "Same-harness comparison of public Inkling-2-Mini recipes on one NVIDIA DGX Spark: speed, lossy or not, quality, context, KV, prefill",
+      "full_name": "davi-1337/vexor",
+      "html_url": "https://github.com/davi-1337/vexor",
+      "description": "A lightweight, high-performance proxy built for modern pentesting and bug bounty hunting.",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 9,
+      "forks_count": 0,
+      "created_at": "2026-11-28T17:11:40Z",
+      "pushed_at": "2026-12-05T13:41:44Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T00:22:44Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Tsotchke-Corporation/GeoRefine",
+      "html_url": "https://github.com/Tsotchke-Corporation/GeoRefine",
+      "description": "GeoRefine lossless and mixed-precision model codec, C17/CUDA/HIP/Eshkol GLC-UNI1 decode runtime, compressed KV-cache kernels, and cryptographic verification",
+      "language": "Python",
+      "topics": [
+        "c17",
+        "cuda",
+        "eshkol",
+        "georefine",
+        "glc-uni",
+        "hip",
+        "kv-cache",
+        "llm-compression",
+        "selenite"
+      ],
+      "stargazers_count": 9,
+      "forks_count": 3,
+      "created_at": "2026-09-28T12:57:25Z",
+      "pushed_at": "2026-12-04T18:55:53Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-05T19:28:10Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "joeldeteves/qwengine",
+      "html_url": "https://github.com/joeldeteves/qwengine",
+      "description": "C++20/CUDA inference engine for Qwen4-35B-A3B (NVFP4) on a single RTX 5090",
+      "language": "C++",
+      "topics": [],
+      "stargazers_count": 8,
+      "forks_count": 2,
+      "created_at": "2026-12-05T20:08:42Z",
+      "pushed_at": "2026-12-06T22:43:19Z",
+      "archived": false,
+      "fork": true,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-06T00:32:44Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "immu4989/dspy-security-bench",
+      "html_url": "https://github.com/immu4989/dspy-security-bench",
+      "description": "Open, privacy-bounded assurance for AI agents: containment provenance, identity passports, authorization twins, OTel evidence, CI gates, and OSCAL.",
+      "language": "Python",
+      "topics": [
+        "agentdojo",
+        "agentic-ai",
+        "ai-agent-security",
+        "ai-evaluation",
+        "ai-security",
+        "authorization",
+        "continuous-assurance",
+        "critical-infrastructure",
+        "dspy",
+        "federal-ai",
+        "github-actions",
+        "llm-security",
+        "mcp",
+        "multi-agent-systems",
+        "opentelemetry",
+        "oscal",
+        "prompt-injection",
+        "security-benchmark",
+        "zero-trust"
+      ],
+      "stargazers_count": 8,
+      "forks_count": 0,
+      "created_at": "2026-06-16T16:18:16Z",
+      "pushed_at": "2026-12-02T04:31:40Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T01:14:57Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "runta-dev/fennec",
+      "html_url": "https://github.com/runta-dev/fennec",
+      "description": "Always-on home for your agents.                    Fennec runs Codex, Claude Code, and Antigravity on a cloud computer that stays on. Machines you already own take the heavy work, and you keep the terminal you already use.",
+      "language": "Go",
+      "topics": [
+        "agents",
+        "claude-code",
+        "cloud-agents",
+        "cloud-agents-cli",
+        "codex",
+        "pi"
+      ],
+      "stargazers_count": 8,
+      "forks_count": 0,
+      "created_at": "2026-11-06T08:04:05Z",
+      "pushed_at": "2026-12-07T03:58:49Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "yihong0618"
+      ],
+      "first_starred_at": "2026-12-04T03:32:50Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Infatoshi/full-game-rl",
+      "html_url": "https://github.com/Infatoshi/full-game-rl",
+      "description": "High-compute, bit-exact whole-game simulator & RL agent skill/recipe",
       "language": "Python",
       "topics": [],
-      "stargazers_count": 6,
-      "forks_count": 0,
-      "created_at": "2026-11-26T18:36:04Z",
-      "pushed_at": "2026-11-28T08:20:26Z",
+      "stargazers_count": 5,
+      "forks_count": 1,
+      "created_at": "2026-12-03T06:58:06Z",
+      "pushed_at": "2026-12-03T06:58:12Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-26T22:17:30Z",
+      "first_starred_at": "2026-12-04T02:52:31Z",
       "network_star_count": 1
     },
     {
-      "full_name": "higebu/rfc-mcp",
-      "html_url": "https://github.com/higebu/rfc-mcp",
-      "description": "MCP server for IETF RFCs: full-text search, per-section retrieval, cross-references and errata over a local SQLite/FTS5 corpus",
-      "language": "Go",
+      "full_name": "P1R4N351/botw-android",
+      "html_url": "https://github.com/P1R4N351/botw-android",
+      "description": "Native Android ports of Breath of the Wild 1.6.0 and Tears of the Kingdom 1.4.3 for the AYN Thor (BotW Native / TotK Native fork), built from one shared branch. Based on AurelioB/totk-android (MIT) and MacNativeGames (MIT). Bring your own game dump.",
+      "language": "C",
       "topics": [],
       "stargazers_count": 4,
       "forks_count": 0,
-      "created_at": "2026-07-12T10:56:59Z",
-      "pushed_at": "2026-11-27T16:40:59Z",
+      "created_at": "2026-11-17T16:56:15Z",
+      "pushed_at": "2026-11-28T20:51:05Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T14:06:22Z",
+      "first_starred_at": "2026-12-02T03:07:21Z",
       "network_star_count": 1
     },
     {
-      "full_name": "shbernal/rfc-ai-tooling",
-      "html_url": "https://github.com/shbernal/rfc-ai-tooling",
-      "description": "40x fewer tokens while reading the RFC corpus, with obsoleted specs flagged",
+      "full_name": "YusefSyed/tool-effect-bench",
+      "html_url": "https://github.com/YusefSyed/tool-effect-bench",
+      "description": "Inspect benchmark that scores prompt injection on tool-using LLM agents from a sandbox's database state, not the transcript. 188 samples, 17 models, 5,628 scored runs. AI security evals; code, logs and paper v0.7.",
       "language": "Python",
       "topics": [
-        "agent-skill",
-        "ietf",
-        "mcp",
-        "mcp-server",
-        "rfc",
-        "skill"
+        "agent-evaluation",
+        "agent-security",
+        "ai-agents",
+        "ai-red-teaming",
+        "ai-safety",
+        "ai-security",
+        "benchmark",
+        "evals",
+        "inspect-ai",
+        "llm-benchmark",
+        "llm-evaluation",
+        "llm-security",
+        "prompt-injection",
+        "tool-use"
       ],
       "stargazers_count": 3,
-      "forks_count": 0,
-      "created_at": "2026-08-01T19:34:55Z",
-      "pushed_at": "2026-11-12T07:19:32Z",
+      "forks_count": 1,
+      "created_at": "2026-11-01T02:21:08Z",
+      "pushed_at": "2026-11-22T04:27:33Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T14:07:22Z",
+      "first_starred_at": "2026-12-03T01:25:45Z",
       "network_star_count": 1
     },
     {
-      "full_name": "kexinchu/DynaQuant",
-      "html_url": "https://github.com/kexinchu/DynaQuant",
-      "description": "",
-      "language": "Python",
+      "full_name": "msuiche/DeepSeek-V4.1-Flash-1017-Dual-Spark",
+      "html_url": "https://github.com/msuiche/DeepSeek-V4.1-Flash-1017-Dual-Spark",
+      "description": "DeepSeek V4.1 Flash 1017 on dual DGX Spark: TensorFold and vLLM recipes, matching Engrams, and C1–C8 thinking off/75 prefill and decode metrics.",
+      "language": "",
       "topics": [],
       "stargazers_count": 2,
       "forks_count": 0,
-      "created_at": "2024-11-30T16:47:13Z",
-      "pushed_at": "2026-10-10T07:16:11Z",
+      "created_at": "2026-11-09T18:26:34Z",
+      "pushed_at": "2026-11-09T19:14:50Z",
+      "archived": false,
+      "fork": true,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T00:25:03Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "v-code01/phantom",
+      "html_url": "https://github.com/v-code01/phantom",
+      "description": "Zero-copy multi-agent LLM KV-cache serving on Apple Silicon Unified Memory",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 2,
+      "forks_count": 0,
+      "created_at": "2026-06-01T05:49:53Z",
+      "pushed_at": "2026-06-01T05:57:01Z",
       "archived": false,
       "fork": false,
       "starred_by": [
         "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T01:22:33Z",
+      "first_starred_at": "2026-12-03T21:33:44Z",
       "network_star_count": 1
     },
     {
-      "full_name": "inktrap/somafm-json",
-      "html_url": "https://github.com/inktrap/somafm-json",
-      "description": "Output of soma-songs https://github.com/inktrap/soma-songs",
-      "language": "",
-      "topics": [
-        "json",
-        "music",
-        "scraper",
-        "somafm"
-      ],
-      "stargazers_count": 1,
+      "full_name": "nowledge-co/htrio",
+      "html_url": "https://github.com/nowledge-co/htrio",
+      "description": "A native Rust HTTP client with a reqwest-style API, HTTP/1.0 through HTTP/3, Alt-Svc discovery, custom DNS, and SOCKS5 UDP support.",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 2,
       "forks_count": 0,
-      "created_at": "2023-08-26T13:20:53Z",
-      "pushed_at": "2023-09-04T06:52:46Z",
+      "created_at": "2026-11-05T17:06:55Z",
+      "pushed_at": "2026-12-06T18:33:15Z",
       "archived": false,
       "fork": false,
       "starred_by": [
-        "alexey-milovidov"
+        "yihong0618"
       ],
-      "first_starred_at": "2026-11-29T17:53:23Z",
+      "first_starred_at": "2026-12-01T04:11:20Z",
       "network_star_count": 1
     },
     {
-      "full_name": "inktrap/soma-songs",
-      "html_url": "https://github.com/inktrap/soma-songs",
-      "description": "Save songs from https://somafm.com as JSON. See  somafm-json for results https://github.com/inktrap/somafm-json",
+      "full_name": "SorcererOfPickles/qwen4-loop-adapter-results",
+      "html_url": "https://github.com/SorcererOfPickles/qwen4-loop-adapter-results",
+      "description": "Negative results: adaptive loop depth on Qwen4-35B-A3B with 28GB VRAM (Chinese/English)",
       "language": "Python",
       "topics": [
-        "json",
-        "music",
-        "scraper",
-        "somafm"
+        "llm",
+        "looped-transformer",
+        "moe",
+        "negative-results",
+        "quantization",
+        "qwen"
       ],
       "stargazers_count": 1,
       "forks_count": 0,
-      "created_at": "2023-08-26T11:44:48Z",
-      "pushed_at": "2023-08-26T14:11:22Z",
+      "created_at": "2026-12-06T05:27:20Z",
+      "pushed_at": "2026-12-07T02:49:15Z",
       "archived": false,
       "fork": false,
       "starred_by": [
-        "alexey-milovidov"
+        "mrexodia"
       ],
-      "first_starred_at": "2026-11-29T17:52:04Z",
+      "first_starred_at": "2026-12-06T14:57:24Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "observer04/refusal-direction-quantization-study",
+      "html_url": "https://github.com/observer04/refusal-direction-quantization-study",
+      "description": "Literature review and exploratory Qwen3.5-9B refusal-edit reproduction with semantic evaluation and native NF4 feasibility.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2026-11-10T09:15:00Z",
+      "pushed_at": "2026-11-10T10:14:31Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T02:21:23Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "msuiche/weightproof",
+      "html_url": "https://github.com/msuiche/weightproof",
+      "description": "Provable LLM inference: zero-knowledge proofs that committed weights (+ GLP steering) produced served tokens",
+      "language": "Rust",
+      "topics": [],
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2026-11-04T14:29:17Z",
+      "pushed_at": "2026-11-12T02:46:19Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-04T00:24:27Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "Blackfrost-AI/Blackfrost-Benchmarks",
+      "html_url": "https://github.com/Blackfrost-AI/Blackfrost-Benchmarks",
+      "description": "Public, cryptographically verifiable benchmark receipts, raw reasoning traces, and reproducible evaluation harnesses for Blackfrost Research models.",
+      "language": "Python",
+      "topics": [],
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2026-12-01T02:02:39Z",
+      "pushed_at": "2026-12-01T14:22:13Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "mrexodia"
+      ],
+      "first_starred_at": "2026-12-03T23:33:31Z",
+      "network_star_count": 1
+    },
+    {
+      "full_name": "BeautyyuYanli/Outsider",
+      "html_url": "https://github.com/BeautyyuYanli/Outsider",
+      "description": "End-to-end encrypted out-of-band secret transfer & handoff for AI Agents and headless environments",
+      "language": "Go",
+      "topics": [],
+      "stargazers_count": 1,
+      "forks_count": 0,
+      "created_at": "2026-11-27T14:41:18Z",
+      "pushed_at": "2026-12-02T08:43:51Z",
+      "archived": false,
+      "fork": false,
+      "starred_by": [
+        "yihong0618"
+      ],
+      "first_starred_at": "2026-12-02T08:56:40Z",
       "network_star_count": 1
     }
   ]
